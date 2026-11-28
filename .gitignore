@@ -1,0 +1,11 @@
+# Private diagnostic reports and generated data
+linux-io-lab.*/
+.linux-io-lab.*/
+.io-tutorial.*/
+*.log
+*.strace
+*.dat
+*.blktrace.*
+*.tar.gz
+*.bin
+reports/
