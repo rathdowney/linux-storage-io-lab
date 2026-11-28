@@ -1,0 +1,14 @@
+name: Validate Bash lab
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax and safety smoke checks
+        run: bash tests/smoke.sh
